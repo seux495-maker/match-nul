@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:23:18Z",
+  "generated_at": "2026-11-29T02:53:19Z",
   "leagues": [
     {
       "id": "fr-l1",
@@ -67,9 +67,9 @@
       "country": "England",
       "zone": "europe",
       "round": "12",
-      "matches_total": 6,
-      "matches_played": 0,
-      "draws": 0
+      "matches_total": 7,
+      "matches_played": 4,
+      "draws": 1
     },
     {
       "id": "en-l2",
@@ -137,8 +137,8 @@
       "country": "Paraguay",
       "zone": "south-america",
       "round": "21",
-      "matches_total": 3,
-      "matches_played": 2,
+      "matches_total": 4,
+      "matches_played": 3,
       "draws": 0
     }
   ]

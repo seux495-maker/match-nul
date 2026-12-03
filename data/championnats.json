@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-03T14:32:08Z",
+  "generated_at": "2026-12-03T17:26:53Z",
   "leagues": [
     {
       "id": "fr-l1",
       "name": "Ligue 1",
       "country": "France",
       "zone": "europe",
-      "round": "13",
+      "round": "12",
       "matches_total": 9,
-      "matches_played": 0,
+      "matches_played": 9,
       "draws": 0
     },
     {
@@ -126,10 +126,10 @@
       "name": "LigaPro",
       "country": "Ecuador",
       "zone": "south-america",
-      "round": "9",
+      "round": "8",
       "matches_total": 3,
-      "matches_played": 0,
-      "draws": 0
+      "matches_played": 3,
+      "draws": 1
     },
     {
       "id": "py-l1",
@@ -137,8 +137,8 @@
       "country": "Paraguay",
       "zone": "south-america",
       "round": "22",
-      "matches_total": 5,
-      "matches_played": 0,
+      "matches_total": 2,
+      "matches_played": 1,
       "draws": 0
     }
   ]

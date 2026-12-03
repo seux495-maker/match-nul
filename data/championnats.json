@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-02T17:17:15Z",
+  "generated_at": "2026-12-03T14:32:08Z",
   "leagues": [
     {
       "id": "fr-l1",
       "name": "Ligue 1",
       "country": "France",
       "zone": "europe",
-      "round": "12",
+      "round": "13",
       "matches_total": 9,
-      "matches_played": 9,
+      "matches_played": 0,
       "draws": 0
     },
     {
@@ -26,10 +26,10 @@
       "name": "La Liga",
       "country": "Spain",
       "zone": "europe",
-      "round": "14",
-      "matches_total": 10,
-      "matches_played": 10,
-      "draws": 2
+      "round": "23",
+      "matches_total": 2,
+      "matches_played": 2,
+      "draws": 0
     },
     {
       "id": "es-l2",
@@ -67,9 +67,9 @@
       "country": "England",
       "zone": "europe",
       "round": "13",
-      "matches_total": 7,
-      "matches_played": 1,
-      "draws": 0
+      "matches_total": 9,
+      "matches_played": 9,
+      "draws": 3
     },
     {
       "id": "en-l2",
@@ -116,29 +116,29 @@
       "name": "Liga Portugal 2",
       "country": "Portugal",
       "zone": "europe",
-      "round": "12",
-      "matches_total": 9,
-      "matches_played": 9,
-      "draws": 5
+      "round": "11",
+      "matches_total": 8,
+      "matches_played": 8,
+      "draws": 4
     },
     {
       "id": "ec-l1",
       "name": "LigaPro",
       "country": "Ecuador",
       "zone": "south-america",
-      "round": "8",
+      "round": "9",
       "matches_total": 3,
-      "matches_played": 3,
-      "draws": 1
+      "matches_played": 0,
+      "draws": 0
     },
     {
       "id": "py-l1",
       "name": "Copa de Primera",
       "country": "Paraguay",
       "zone": "south-america",
-      "round": "21",
-      "matches_total": 6,
-      "matches_played": 6,
+      "round": "22",
+      "matches_total": 5,
+      "matches_played": 0,
       "draws": 0
     }
   ]

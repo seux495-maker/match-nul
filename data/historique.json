@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:23:10Z",
+  "generated_at": "2026-12-04T11:02:07Z",
   "leagues": [
     {
       "id": "fr-l1",
@@ -167,11 +167,12 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "matches_played": 120,
-      "draws": 33,
-      "draw_pct": 27.5
+      "matches_played": 130,
+      "draws": 37,
+      "draw_pct": 28.5
     },
     {
       "id": "en-l2",

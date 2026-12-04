@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:02:07Z",
+  "generated_at": "2026-12-04T20:19:30Z",
   "leagues": [
     {
       "id": "fr-l1",
@@ -82,13 +82,23 @@
       "draws": 4
     },
     {
+      "id": "gr-l1",
+      "name": "Super League",
+      "country": "Greece",
+      "zone": "europe",
+      "round": "12",
+      "matches_total": 7,
+      "matches_played": 7,
+      "draws": 2
+    },
+    {
       "id": "tr-l1",
       "name": "Süper Lig",
       "country": "Turkey",
       "zone": "europe",
       "round": "14",
-      "matches_total": 9,
-      "matches_played": 0,
+      "matches_total": 2,
+      "matches_played": 1,
       "draws": 0
     },
     {
@@ -96,30 +106,30 @@
       "name": "Primeira Liga",
       "country": "Portugal",
       "zone": "europe",
-      "round": "11",
-      "matches_total": 1,
-      "matches_played": 0,
-      "draws": 0
+      "round": "12",
+      "matches_total": 9,
+      "matches_played": 9,
+      "draws": 3
     },
     {
       "id": "pt-l2",
       "name": "Liga Portugal 2",
       "country": "Portugal",
       "zone": "europe",
-      "round": "11",
-      "matches_total": 8,
-      "matches_played": 8,
-      "draws": 4
+      "round": "13",
+      "matches_total": 1,
+      "matches_played": 1,
+      "draws": 0
     },
     {
       "id": "ec-l1",
       "name": "LigaPro",
       "country": "Ecuador",
       "zone": "south-america",
-      "round": "9",
+      "round": "8",
       "matches_total": 3,
-      "matches_played": 0,
-      "draws": 0
+      "matches_played": 3,
+      "draws": 1
     },
     {
       "id": "py-l1",
@@ -127,8 +137,8 @@
       "country": "Paraguay",
       "zone": "south-america",
       "round": "22",
-      "matches_total": 4,
-      "matches_played": 0,
+      "matches_total": 3,
+      "matches_played": 2,
       "draws": 0
     }
   ]

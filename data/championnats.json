@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:53:21Z",
+  "generated_at": "2026-12-05T22:30:36Z",
   "leagues": [
     {
       "id": "fr-l1",
@@ -7,9 +7,9 @@
       "country": "France",
       "zone": "europe",
       "round": "13",
-      "matches_total": 5,
-      "matches_played": 2,
-      "draws": 1
+      "matches_total": 6,
+      "matches_played": 6,
+      "draws": 2
     },
     {
       "id": "fr-l2",
@@ -17,9 +17,9 @@
       "country": "France",
       "zone": "europe",
       "round": "14",
-      "matches_total": 7,
-      "matches_played": 7,
-      "draws": 3
+      "matches_total": 8,
+      "matches_played": 8,
+      "draws": 4
     },
     {
       "id": "es-l1",
@@ -27,8 +27,8 @@
       "country": "Spain",
       "zone": "europe",
       "round": "15",
-      "matches_total": 4,
-      "matches_played": 4,
+      "matches_total": 5,
+      "matches_played": 5,
       "draws": 1
     },
     {
@@ -37,9 +37,9 @@
       "country": "Spain",
       "zone": "europe",
       "round": "17",
-      "matches_total": 3,
-      "matches_played": 3,
-      "draws": 1
+      "matches_total": 4,
+      "matches_played": 4,
+      "draws": 2
     },
     {
       "id": "it-l1",
@@ -47,8 +47,8 @@
       "country": "Italy",
       "zone": "europe",
       "round": "14",
-      "matches_total": 3,
-      "matches_played": 3,
+      "matches_total": 4,
+      "matches_played": 4,
       "draws": 1
     },
     {
@@ -58,7 +58,7 @@
       "zone": "europe",
       "round": "15",
       "matches_total": 6,
-      "matches_played": 5,
+      "matches_played": 6,
       "draws": 2
     },
     {
@@ -67,9 +67,9 @@
       "country": "England",
       "zone": "europe",
       "round": "14",
-      "matches_total": 7,
-      "matches_played": 6,
-      "draws": 2
+      "matches_total": 8,
+      "matches_played": 7,
+      "draws": 3
     },
     {
       "id": "en-l2",
@@ -107,9 +107,9 @@
       "country": "Portugal",
       "zone": "europe",
       "round": "13",
-      "matches_total": 2,
-      "matches_played": 2,
-      "draws": 0
+      "matches_total": 3,
+      "matches_played": 3,
+      "draws": 1
     },
     {
       "id": "pt-l2",
@@ -117,16 +117,6 @@
       "country": "Portugal",
       "zone": "europe",
       "round": "13",
-      "matches_total": 3,
-      "matches_played": 3,
-      "draws": 1
-    },
-    {
-      "id": "ec-l1",
-      "name": "LigaPro",
-      "country": "Ecuador",
-      "zone": "south-america",
-      "round": "8",
       "matches_total": 3,
       "matches_played": 3,
       "draws": 1

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:53:46Z",
+  "generated_at": "2026-12-06T03:00:10Z",
   "leagues": [
     {
       "id": "fr-l1",
@@ -10,6 +10,16 @@
       "matches_total": 6,
       "matches_played": 6,
       "draws": 2
+    },
+    {
+      "id": "fr-l2",
+      "name": "Ligue 2",
+      "country": "France",
+      "zone": "europe",
+      "round": "14",
+      "matches_total": 8,
+      "matches_played": 8,
+      "draws": 4
     },
     {
       "id": "es-l1",

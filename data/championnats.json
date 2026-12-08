@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:02:11Z",
+  "generated_at": "2026-12-08T01:15:15Z",
   "leagues": [
     {
       "id": "fr-l1",
@@ -17,8 +17,8 @@
       "country": "France",
       "zone": "europe",
       "round": "14",
-      "matches_total": 8,
-      "matches_played": 8,
+      "matches_total": 9,
+      "matches_played": 9,
       "draws": 4
     },
     {
@@ -27,8 +27,8 @@
       "country": "Spain",
       "zone": "europe",
       "round": "15",
-      "matches_total": 9,
-      "matches_played": 9,
+      "matches_total": 10,
+      "matches_played": 10,
       "draws": 2
     },
     {
@@ -37,8 +37,8 @@
       "country": "Spain",
       "zone": "europe",
       "round": "17",
-      "matches_total": 9,
-      "matches_played": 9,
+      "matches_total": 11,
+      "matches_played": 11,
       "draws": 4
     },
     {
@@ -47,8 +47,8 @@
       "country": "Italy",
       "zone": "europe",
       "round": "14",
-      "matches_total": 8,
-      "matches_played": 8,
+      "matches_total": 10,
+      "matches_played": 10,
       "draws": 3
     },
     {
@@ -87,8 +87,8 @@
       "country": "Greece",
       "zone": "europe",
       "round": "13",
-      "matches_total": 5,
-      "matches_played": 5,
+      "matches_total": 6,
+      "matches_played": 6,
       "draws": 0
     },
     {
@@ -97,9 +97,9 @@
       "country": "Turkey",
       "zone": "europe",
       "round": "14",
-      "matches_total": 8,
-      "matches_played": 8,
-      "draws": 4
+      "matches_total": 9,
+      "matches_played": 9,
+      "draws": 5
     },
     {
       "id": "pt-l1",
@@ -107,8 +107,8 @@
       "country": "Portugal",
       "zone": "europe",
       "round": "13",
-      "matches_total": 8,
-      "matches_played": 8,
+      "matches_total": 9,
+      "matches_played": 9,
       "draws": 3
     },
     {
@@ -117,8 +117,8 @@
       "country": "Portugal",
       "zone": "europe",
       "round": "13",
-      "matches_total": 7,
-      "matches_played": 7,
+      "matches_total": 8,
+      "matches_played": 8,
       "draws": 3
     },
     {

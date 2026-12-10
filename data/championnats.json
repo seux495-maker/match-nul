@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T05:55:56Z",
+  "generated_at": "2026-12-10T08:11:50Z",
   "leagues": [
     {
       "id": "fr-l1",
@@ -16,10 +16,10 @@
       "name": "Ligue 2",
       "country": "France",
       "zone": "europe",
-      "round": "15",
+      "round": "14",
       "matches_total": 9,
-      "matches_played": 0,
-      "draws": 0
+      "matches_played": 9,
+      "draws": 4
     },
     {
       "id": "es-l1",
@@ -76,10 +76,10 @@
       "name": "Championship",
       "country": "England",
       "zone": "europe",
-      "round": "21",
+      "round": "20",
       "matches_total": 12,
-      "matches_played": 0,
-      "draws": 0
+      "matches_played": 12,
+      "draws": 5
     },
     {
       "id": "gr-l1",

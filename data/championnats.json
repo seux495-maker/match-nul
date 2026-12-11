@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:47:53Z",
+  "generated_at": "2026-12-11T09:41:58Z",
   "leagues": [
     {
       "id": "fr-l1",
@@ -96,10 +96,10 @@
       "name": "Süper Lig",
       "country": "Turkey",
       "zone": "europe",
-      "round": "15",
+      "round": "14",
       "matches_total": 9,
-      "matches_played": 0,
-      "draws": 0
+      "matches_played": 9,
+      "draws": 5
     },
     {
       "id": "pt-l1",

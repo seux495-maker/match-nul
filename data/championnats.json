@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-11T11:26:05Z",
+  "generated_at": "2026-12-12T05:04:50Z",
   "leagues": [
     {
       "id": "fr-l1",
       "name": "Ligue 1",
       "country": "France",
       "zone": "europe",
-      "round": "13",
-      "matches_total": 9,
-      "matches_played": 9,
-      "draws": 2
+      "round": "14",
+      "matches_total": 4,
+      "matches_played": 1,
+      "draws": 1
     },
     {
       "id": "fr-l2",
       "name": "Ligue 2",
       "country": "France",
       "zone": "europe",
-      "round": "14",
-      "matches_total": 9,
-      "matches_played": 9,
-      "draws": 4
+      "round": "15",
+      "matches_total": 6,
+      "matches_played": 5,
+      "draws": 2
     },
     {
       "id": "es-l1",
       "name": "La Liga",
       "country": "Spain",
       "zone": "europe",
-      "round": "8",
-      "matches_total": 10,
-      "matches_played": 10,
-      "draws": 4
+      "round": "16",
+      "matches_total": 1,
+      "matches_played": 1,
+      "draws": 1
     },
     {
       "id": "es-l2",
       "name": "Segunda División",
       "country": "Spain",
       "zone": "europe",
-      "round": "13",
-      "matches_total": 11,
-      "matches_played": 11,
+      "round": "18",
+      "matches_total": 2,
+      "matches_played": 1,
       "draws": 1
     },
     {
@@ -46,10 +46,10 @@
       "name": "Serie A",
       "country": "Italy",
       "zone": "europe",
-      "round": "14",
-      "matches_total": 10,
-      "matches_played": 10,
-      "draws": 3
+      "round": "15",
+      "matches_total": 1,
+      "matches_played": 1,
+      "draws": 0
     },
     {
       "id": "it-l2",
@@ -76,10 +76,10 @@
       "name": "Championship",
       "country": "England",
       "zone": "europe",
-      "round": "20",
-      "matches_total": 12,
-      "matches_played": 12,
-      "draws": 5
+      "round": "21",
+      "matches_total": 9,
+      "matches_played": 1,
+      "draws": 0
     },
     {
       "id": "gr-l1",
@@ -96,20 +96,20 @@
       "name": "Süper Lig",
       "country": "Turkey",
       "zone": "europe",
-      "round": "14",
-      "matches_total": 9,
-      "matches_played": 9,
-      "draws": 5
+      "round": "15",
+      "matches_total": 2,
+      "matches_played": 1,
+      "draws": 0
     },
     {
       "id": "pt-l1",
       "name": "Primeira Liga",
       "country": "Portugal",
       "zone": "europe",
-      "round": "13",
-      "matches_total": 9,
-      "matches_played": 9,
-      "draws": 3
+      "round": "14",
+      "matches_total": 1,
+      "matches_played": 1,
+      "draws": 1
     },
     {
       "id": "pt-l2",

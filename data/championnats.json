@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:50:04Z",
+  "generated_at": "2026-12-12T10:11:16Z",
   "leagues": [
     {
       "id": "fr-l1",
@@ -7,9 +7,9 @@
       "country": "France",
       "zone": "europe",
       "round": "14",
-      "matches_total": 4,
-      "matches_played": 1,
-      "draws": 1
+      "matches_total": 8,
+      "matches_played": 0,
+      "draws": 0
     },
     {
       "id": "fr-l2",
@@ -20,16 +20,6 @@
       "matches_total": 6,
       "matches_played": 5,
       "draws": 2
-    },
-    {
-      "id": "es-l1",
-      "name": "La Liga",
-      "country": "Spain",
-      "zone": "europe",
-      "round": "16",
-      "matches_total": 1,
-      "matches_played": 1,
-      "draws": 1
     },
     {
       "id": "es-l2",
@@ -77,18 +67,8 @@
       "country": "England",
       "zone": "europe",
       "round": "21",
-      "matches_total": 9,
+      "matches_total": 1,
       "matches_played": 1,
-      "draws": 0
-    },
-    {
-      "id": "gr-l1",
-      "name": "Super League",
-      "country": "Greece",
-      "zone": "europe",
-      "round": "13",
-      "matches_total": 6,
-      "matches_played": 6,
       "draws": 0
     },
     {
@@ -97,8 +77,8 @@
       "country": "Turkey",
       "zone": "europe",
       "round": "15",
-      "matches_total": 2,
-      "matches_played": 1,
+      "matches_total": 8,
+      "matches_played": 0,
       "draws": 0
     },
     {

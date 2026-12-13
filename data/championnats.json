@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T03:58:47Z",
+  "generated_at": "2026-12-13T06:09:18Z",
   "leagues": [
     {
       "id": "fr-l1",
@@ -32,16 +32,6 @@
       "draws": 3
     },
     {
-      "id": "es-l2",
-      "name": "Segunda División",
-      "country": "Spain",
-      "zone": "europe",
-      "round": "18",
-      "matches_total": 6,
-      "matches_played": 5,
-      "draws": 4
-    },
-    {
       "id": "it-l1",
       "name": "Serie A",
       "country": "Italy",
@@ -57,7 +47,7 @@
       "country": "Italy",
       "zone": "europe",
       "round": "17",
-      "matches_total": 5,
+      "matches_total": 7,
       "matches_played": 5,
       "draws": 2
     },
@@ -97,7 +87,7 @@
       "country": "Turkey",
       "zone": "europe",
       "round": "15",
-      "matches_total": 5,
+      "matches_total": 4,
       "matches_played": 4,
       "draws": 0
     },
@@ -116,10 +106,10 @@
       "name": "Liga Portugal 2",
       "country": "Portugal",
       "zone": "europe",
-      "round": "11",
-      "matches_total": 1,
-      "matches_played": 0,
-      "draws": 0
+      "round": "14",
+      "matches_total": 3,
+      "matches_played": 3,
+      "draws": 2
     },
     {
       "id": "ec-l1",

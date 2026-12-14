@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:35:44Z",
+  "generated_at": "2026-12-14T09:55:31Z",
   "leagues": [
     {
       "id": "fr-l1",
@@ -116,10 +116,10 @@
       "name": "Liga Portugal 2",
       "country": "Portugal",
       "zone": "europe",
-      "round": "14",
-      "matches_total": 6,
-      "matches_played": 6,
-      "draws": 2
+      "round": "11",
+      "matches_total": 1,
+      "matches_played": 0,
+      "draws": 0
     },
     {
       "id": "ec-l1",

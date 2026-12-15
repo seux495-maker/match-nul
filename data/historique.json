@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:55:31Z",
+  "generated_at": "2026-12-15T09:30:17Z",
   "leagues": [
     {
       "id": "fr-l1",
@@ -45,11 +45,12 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
-      "matches_played": 125,
-      "draws": 33,
-      "draw_pct": 26.4
+      "matches_played": 134,
+      "draws": 37,
+      "draw_pct": 27.6
     },
     {
       "id": "es-l1",
@@ -72,11 +73,12 @@
         13,
         14,
         15,
+        16,
         23
       ],
-      "matches_played": 71,
-      "draws": 20,
-      "draw_pct": 28.2
+      "matches_played": 81,
+      "draws": 26,
+      "draw_pct": 32.1
     },
     {
       "id": "es-l2",
@@ -126,11 +128,12 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
-      "matches_played": 129,
-      "draws": 24,
-      "draw_pct": 18.6
+      "matches_played": 139,
+      "draws": 27,
+      "draw_pct": 19.4
     },
     {
       "id": "it-l2",
@@ -179,10 +182,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
-      "matches_played": 140,
-      "draws": 42,
+      "matches_played": 150,
+      "draws": 45,
       "draw_pct": 30.0
     },
     {

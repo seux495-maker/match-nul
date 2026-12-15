@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:10:58Z",
+  "generated_at": "2026-12-15T14:38:45Z",
   "leagues": [
     {
       "id": "fr-l1",
@@ -136,10 +136,10 @@
       "name": "Copa de Primera",
       "country": "Paraguay",
       "zone": "south-america",
-      "round": "22",
+      "round": "1",
       "matches_total": 6,
-      "matches_played": 6,
-      "draws": 2
+      "matches_played": 0,
+      "draws": 0
     }
   ]
 }

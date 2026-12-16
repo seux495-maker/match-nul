@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:46:00Z",
+  "generated_at": "2026-12-16T20:48:46Z",
   "leagues": [
     {
       "id": "fr-l1",
@@ -86,19 +86,19 @@
       "name": "Super League",
       "country": "Greece",
       "zone": "europe",
-      "round": "14",
+      "round": "7",
       "matches_total": 7,
       "matches_played": 7,
-      "draws": 2
+      "draws": 1
     },
     {
       "id": "tr-l1",
       "name": "Süper Lig",
       "country": "Turkey",
       "zone": "europe",
-      "round": "16",
+      "round": "15",
       "matches_total": 9,
-      "matches_played": 0,
+      "matches_played": 9,
       "draws": 0
     },
     {

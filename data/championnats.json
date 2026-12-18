@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:24:15Z",
+  "generated_at": "2026-12-18T22:43:00Z",
   "leagues": [
     {
       "id": "fr-l1",
@@ -46,20 +46,20 @@
       "name": "Serie A",
       "country": "Italy",
       "zone": "europe",
-      "round": "15",
-      "matches_total": 10,
-      "matches_played": 10,
-      "draws": 3
+      "round": "16",
+      "matches_total": 3,
+      "matches_played": 2,
+      "draws": 0
     },
     {
       "id": "it-l2",
       "name": "Serie B",
       "country": "Italy",
       "zone": "europe",
-      "round": "17",
-      "matches_total": 10,
-      "matches_played": 10,
-      "draws": 3
+      "round": "18",
+      "matches_total": 5,
+      "matches_played": 1,
+      "draws": 1
     },
     {
       "id": "en-l1",
@@ -76,10 +76,10 @@
       "name": "Championship",
       "country": "England",
       "zone": "europe",
-      "round": "21",
-      "matches_total": 12,
-      "matches_played": 12,
-      "draws": 3
+      "round": "22",
+      "matches_total": 10,
+      "matches_played": 1,
+      "draws": 0
     },
     {
       "id": "gr-l1",
@@ -96,10 +96,10 @@
       "name": "Süper Lig",
       "country": "Turkey",
       "zone": "europe",
-      "round": "15",
-      "matches_total": 9,
-      "matches_played": 9,
-      "draws": 0
+      "round": "16",
+      "matches_total": 2,
+      "matches_played": 2,
+      "draws": 1
     },
     {
       "id": "pt-l1",
@@ -116,10 +116,10 @@
       "name": "Liga Portugal 2",
       "country": "Portugal",
       "zone": "europe",
-      "round": "14",
-      "matches_total": 9,
-      "matches_played": 9,
-      "draws": 3
+      "round": "15",
+      "matches_total": 1,
+      "matches_played": 1,
+      "draws": 1
     },
     {
       "id": "ec-l1",

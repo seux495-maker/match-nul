@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-19T22:04:03Z",
+  "generated_at": "2026-12-20T00:32:37Z",
   "leagues": [
     {
       "id": "fr-l1",
       "name": "Ligue 1",
       "country": "France",
       "zone": "europe",
-      "round": "15",
+      "round": "14",
       "matches_total": 9,
-      "matches_played": 0,
-      "draws": 0
+      "matches_played": 9,
+      "draws": 1
     },
     {
       "id": "fr-l2",
@@ -27,8 +27,8 @@
       "country": "Spain",
       "zone": "europe",
       "round": "17",
-      "matches_total": 4,
-      "matches_played": 3,
+      "matches_total": 5,
+      "matches_played": 4,
       "draws": 0
     },
     {
@@ -37,8 +37,8 @@
       "country": "Spain",
       "zone": "europe",
       "round": "19",
-      "matches_total": 5,
-      "matches_played": 4,
+      "matches_total": 6,
+      "matches_played": 5,
       "draws": 1
     },
     {
@@ -47,7 +47,7 @@
       "country": "Italy",
       "zone": "europe",
       "round": "16",
-      "matches_total": 5,
+      "matches_total": 6,
       "matches_played": 5,
       "draws": 1
     },
@@ -86,10 +86,10 @@
       "name": "Super League",
       "country": "Greece",
       "zone": "europe",
-      "round": "13",
-      "matches_total": 1,
-      "matches_played": 0,
-      "draws": 0
+      "round": "15",
+      "matches_total": 3,
+      "matches_played": 3,
+      "draws": 1
     },
     {
       "id": "tr-l1",
@@ -106,9 +106,9 @@
       "name": "Primeira Liga",
       "country": "Portugal",
       "zone": "europe",
-      "round": "15",
+      "round": "11",
       "matches_total": 1,
-      "matches_played": 1,
+      "matches_played": 0,
       "draws": 0
     },
     {
@@ -116,10 +116,10 @@
       "name": "Liga Portugal 2",
       "country": "Portugal",
       "zone": "europe",
-      "round": "11",
-      "matches_total": 1,
-      "matches_played": 0,
-      "draws": 0
+      "round": "15",
+      "matches_total": 2,
+      "matches_played": 2,
+      "draws": 1
     },
     {
       "id": "ec-l1",
@@ -130,6 +130,16 @@
       "matches_total": 3,
       "matches_played": 3,
       "draws": 1
+    },
+    {
+      "id": "py-l1",
+      "name": "Copa de Primera",
+      "country": "Paraguay",
+      "zone": "south-america",
+      "round": "1",
+      "matches_total": 6,
+      "matches_played": 0,
+      "draws": 0
     }
   ]
 }

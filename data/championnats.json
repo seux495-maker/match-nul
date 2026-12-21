@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T00:57:35Z",
+  "generated_at": "2026-12-21T20:49:22Z",
   "leagues": [
     {
       "id": "fr-l1",
@@ -76,10 +76,10 @@
       "name": "Championship",
       "country": "England",
       "zone": "europe",
-      "round": "23",
+      "round": "22",
       "matches_total": 12,
-      "matches_played": 0,
-      "draws": 0
+      "matches_played": 12,
+      "draws": 4
     },
     {
       "id": "gr-l1",
@@ -97,8 +97,8 @@
       "country": "Turkey",
       "zone": "europe",
       "round": "16",
-      "matches_total": 8,
-      "matches_played": 8,
+      "matches_total": 9,
+      "matches_played": 9,
       "draws": 4
     },
     {
@@ -107,8 +107,8 @@
       "country": "Portugal",
       "zone": "europe",
       "round": "15",
-      "matches_total": 5,
-      "matches_played": 5,
+      "matches_total": 6,
+      "matches_played": 6,
       "draws": 4
     },
     {

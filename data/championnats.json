@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:46:47Z",
+  "generated_at": "2026-12-22T21:00:12Z",
   "leagues": [
     {
       "id": "fr-l1",
@@ -107,8 +107,8 @@
       "country": "Portugal",
       "zone": "europe",
       "round": "15",
-      "matches_total": 7,
-      "matches_played": 7,
+      "matches_total": 8,
+      "matches_played": 8,
       "draws": 4
     },
     {
@@ -117,8 +117,8 @@
       "country": "Portugal",
       "zone": "europe",
       "round": "15",
-      "matches_total": 5,
-      "matches_played": 5,
+      "matches_total": 6,
+      "matches_played": 6,
       "draws": 2
     },
     {
@@ -128,6 +128,16 @@
       "zone": "south-america",
       "round": "1",
       "matches_total": 8,
+      "matches_played": 0,
+      "draws": 0
+    },
+    {
+      "id": "ar-l1",
+      "name": "Liga Profesional",
+      "country": "Argentina",
+      "zone": "south-america",
+      "round": "1",
+      "matches_total": 15,
       "matches_played": 0,
       "draws": 0
     },

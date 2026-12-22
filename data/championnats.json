@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:04:10Z",
+  "generated_at": "2026-12-22T18:46:47Z",
   "leagues": [
     {
       "id": "fr-l1",
@@ -126,10 +126,10 @@
       "name": "LigaPro",
       "country": "Ecuador",
       "zone": "south-america",
-      "round": "10",
-      "matches_total": 3,
-      "matches_played": 3,
-      "draws": 1
+      "round": "1",
+      "matches_total": 8,
+      "matches_played": 0,
+      "draws": 0
     },
     {
       "id": "py-l1",

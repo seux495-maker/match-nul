@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:46:20Z",
+  "generated_at": "2026-12-22T01:18:54Z",
   "leagues": [
     {
       "id": "fr-l1",
@@ -86,10 +86,10 @@
       "name": "Super League",
       "country": "Greece",
       "zone": "europe",
-      "round": "13",
-      "matches_total": 1,
-      "matches_played": 0,
-      "draws": 0
+      "round": "15",
+      "matches_total": 7,
+      "matches_played": 7,
+      "draws": 2
     },
     {
       "id": "tr-l1",
@@ -107,8 +107,8 @@
       "country": "Portugal",
       "zone": "europe",
       "round": "15",
-      "matches_total": 6,
-      "matches_played": 6,
+      "matches_total": 7,
+      "matches_played": 7,
       "draws": 4
     },
     {

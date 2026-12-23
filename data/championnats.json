@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:01:24Z",
+  "generated_at": "2026-12-23T18:40:45Z",
   "leagues": [
     {
       "id": "fr-l1",
@@ -120,6 +120,16 @@
       "matches_total": 6,
       "matches_played": 6,
       "draws": 2
+    },
+    {
+      "id": "co-l1",
+      "name": "Primera A",
+      "country": "Colombia",
+      "zone": "south-america",
+      "round": "1",
+      "matches_total": 10,
+      "matches_played": 0,
+      "draws": 0
     },
     {
       "id": "ec-l1",

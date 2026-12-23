@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:54:01Z",
+  "generated_at": "2026-12-23T23:44:10Z",
   "leagues": [
     {
       "id": "fr-l1",
@@ -117,9 +117,9 @@
       "country": "Portugal",
       "zone": "europe",
       "round": "15",
-      "matches_total": 7,
-      "matches_played": 7,
-      "draws": 2
+      "matches_total": 8,
+      "matches_played": 8,
+      "draws": 3
     },
     {
       "id": "co-l1",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:20:30Z",
+  "generated_at": "2026-12-26T19:35:12Z",
   "leagues": [
     {
       "id": "fr-l1",
@@ -56,10 +56,10 @@
       "name": "Serie B",
       "country": "Italy",
       "zone": "europe",
-      "round": "18",
-      "matches_total": 10,
-      "matches_played": 10,
-      "draws": 3
+      "round": "19",
+      "matches_total": 6,
+      "matches_played": 1,
+      "draws": 0
     },
     {
       "id": "en-l1",

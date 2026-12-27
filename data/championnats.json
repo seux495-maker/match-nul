@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:42:08Z",
+  "generated_at": "2026-12-27T01:14:07Z",
   "leagues": [
     {
       "id": "fr-l1",
@@ -106,10 +106,10 @@
       "name": "Primeira Liga",
       "country": "Portugal",
       "zone": "europe",
-      "round": "15",
-      "matches_total": 9,
-      "matches_played": 9,
-      "draws": 4
+      "round": "11",
+      "matches_total": 1,
+      "matches_played": 0,
+      "draws": 0
     },
     {
       "id": "pt-l2",

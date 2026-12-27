@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T01:14:07Z",
+  "generated_at": "2026-12-27T17:48:14Z",
   "leagues": [
     {
       "id": "fr-l1",
@@ -57,9 +57,9 @@
       "country": "Italy",
       "zone": "europe",
       "round": "19",
-      "matches_total": 6,
-      "matches_played": 1,
-      "draws": 0
+      "matches_total": 8,
+      "matches_played": 8,
+      "draws": 4
     },
     {
       "id": "en-l1",
@@ -67,8 +67,8 @@
       "country": "England",
       "zone": "europe",
       "round": "17",
-      "matches_total": 7,
-      "matches_played": 7,
+      "matches_total": 8,
+      "matches_played": 8,
       "draws": 2
     },
     {
@@ -106,9 +106,9 @@
       "name": "Primeira Liga",
       "country": "Portugal",
       "zone": "europe",
-      "round": "11",
+      "round": "16",
       "matches_total": 1,
-      "matches_played": 0,
+      "matches_played": 1,
       "draws": 0
     },
     {
@@ -116,10 +116,10 @@
       "name": "Liga Portugal 2",
       "country": "Portugal",
       "zone": "europe",
-      "round": "15",
-      "matches_total": 8,
-      "matches_played": 8,
-      "draws": 3
+      "round": "16",
+      "matches_total": 2,
+      "matches_played": 2,
+      "draws": 0
     },
     {
       "id": "co-l1",
